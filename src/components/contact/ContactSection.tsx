@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useRef, useEffect } from "react";
+import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { useInView } from "@/hooks/useInView";
 import { Mail, GitFork, Link, Send, MapPin, ArrowUpRight, Copy, Check } from "lucide-react";
