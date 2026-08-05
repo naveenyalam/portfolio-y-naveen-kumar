@@ -4,6 +4,7 @@ import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { useTheme } from "next-themes";
 import { Menu, X, Sun, Moon } from "lucide-react";
+import Image from "next/image";
 
 const navLinks = [
   { label: "About", href: "#about" },
@@ -47,8 +48,14 @@ export default function Navbar() {
             whileHover={{ scale: 1.02 }}
             whileTap={{ scale: 0.98 }}
           >
-            <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-[var(--gradient-start)] to-[var(--gradient-mid)] flex items-center justify-center text-white font-bold text-sm shadow-lg">
-              YN
+            <div className="w-9 h-9 rounded-xl overflow-hidden shadow-lg ring-1 ring-[var(--accent)]/20">
+              <Image
+                src="/profile.jpg"
+                alt="Y. Naveen Kumar"
+                width={36}
+                height={36}
+                className="w-full h-full object-cover"
+              />
             </div>
             <span className="font-semibold text-foreground text-sm tracking-tight hidden sm:block">
               Naveen Kumar

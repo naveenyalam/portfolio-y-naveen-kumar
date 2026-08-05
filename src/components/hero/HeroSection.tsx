@@ -3,6 +3,7 @@
 import { useState, useEffect, useCallback } from "react";
 import { motion } from "framer-motion";
 import { ArrowDown, Download, Mail, Briefcase, Sparkles } from "lucide-react";
+import Image from "next/image";
 import dynamic from "next/dynamic";
 
 const Scene3D = dynamic(() => import("./Scene3D"), { ssr: false });
@@ -201,8 +202,15 @@ export default function HeroSection() {
             className="mt-8 glass-card p-6 sm:p-8 max-w-md w-full animate-float"
           >
             <div className="flex items-center gap-4 mb-4">
-              <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-[var(--gradient-start)] to-[var(--gradient-mid)] flex items-center justify-center text-white text-xl font-bold shadow-lg">
-                YN
+              <div className="w-14 h-14 rounded-2xl overflow-hidden shadow-lg ring-2 ring-[var(--accent)]/30">
+                <Image
+                  src="/profile.jpg"
+                  alt="Y. Naveen Kumar"
+                  width={56}
+                  height={56}
+                  className="w-full h-full object-cover"
+                  priority
+                />
               </div>
               <div className="text-left">
                 <h3 className="font-semibold text-foreground">Y. Naveen Kumar</h3>

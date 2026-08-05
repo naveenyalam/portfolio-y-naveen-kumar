@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { GitFork, Link, Mail, Heart, ArrowUp } from "lucide-react";
+import Image from "next/image";
 
 const links = [
   { label: "About", href: "#about" },
@@ -29,8 +30,14 @@ export default function Footer() {
           {/* Brand */}
           <div>
             <div className="flex items-center gap-2 mb-4">
-              <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-[var(--gradient-start)] to-[var(--gradient-mid)] flex items-center justify-center text-white font-bold text-sm shadow-lg">
-                YN
+              <div className="w-9 h-9 rounded-xl overflow-hidden shadow-lg ring-1 ring-[var(--accent)]/20">
+                <Image
+                  src="/profile.jpg"
+                  alt="Y. Naveen Kumar"
+                  width={36}
+                  height={36}
+                  className="w-full h-full object-cover"
+                />
               </div>
               <span className="font-semibold text-foreground">Naveen Kumar</span>
             </div>
